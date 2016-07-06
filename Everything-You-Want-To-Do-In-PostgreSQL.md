@@ -29,6 +29,9 @@ Here is a quick list of commands you'll use all the time.
 <dt><strong>List tables in connected database</strong></dt>
 <dd><pre>postgres=# \dt</pre></dd>
 
+<dt><strong>List columns on table</strong></dt>
+<dd><pre>postgres=# \d [tablename]</pre></dd>
+
 <dt><strong>Create table</strong></dt>
 <dd><pre>postgres=# CREATE TABLE CUISINE_CODE(CODE CHAR(20), CODEDESC VARCHAR(200));</pre></dd>
 
@@ -37,9 +40,6 @@ Here is a quick list of commands you'll use all the time.
 
 <dt><strong>Save table query results to a file</strong></dt>
 <dd><pre>postgres=# COPY (select * from [tablename]) TO ''/path/to/file/[tablename].csv' With CSV DELIMITER ',';</pre></dd>
-
-<dt><strong>List columns on table</strong></dt>
-<dd><pre>postgres=# \d [tablename]</pre></dd>
 
 <dt><strong>Backup database</strong></dt>
 <dd><pre>$ pg_dump --no-privileges --no-owner --no-reconnect -U [username] [databasename] -Fc &gt; backup.dump</pre></dd>
