@@ -46,6 +46,9 @@ Here is a quick list of commands you'll use all the time.
 
 (The database will not be created by this command, you must create it yourself from before executing psql)
 
+<dt><strong>Copy data to a file</strong></dt>
+<dd><pre>postgres=# copy (select * from [tablename]) to '/usr/local/test.csv' With CSV DELIMITER ',';</pre></dd>
+
 <dt><strong>Delete a table</strong></dt>
 <dd><pre>postgres=# DROP TABLE [tablename]</pre></dd>
 
