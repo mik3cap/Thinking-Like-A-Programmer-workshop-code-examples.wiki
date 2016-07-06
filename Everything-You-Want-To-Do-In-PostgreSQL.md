@@ -35,6 +35,9 @@ Here is a quick list of commands you'll use all the time.
 <dt><strong>Load data into table</strong></dt>
 <dd><pre>postgres=# COPY [temp_table] FROM '/path/to/file/WebExtract.txt' DELIMITER ',' CSV;</pre></dd>
 
+<dt><strong>Save table query results to a file</strong></dt>
+<dd><pre>postgres=# COPY (select * from [tablename]) TO ''/path/to/file/[tablename].csv' With CSV DELIMITER ',';</pre></dd>
+
 <dt><strong>List columns on table</strong></dt>
 <dd><pre>postgres=# \d [tablename]</pre></dd>
 
@@ -45,9 +48,6 @@ Here is a quick list of commands you'll use all the time.
 <dd><pre>$ pg_restore -d [databasename] &lt; backup.dump</pre></dd>
 
 (The database will not be created by this command, you must create it yourself from before executing psql)
-
-<dt><strong>Copy data to a file</strong></dt>
-<dd><pre>postgres=# copy (select * from [tablename]) to '/usr/local/test.csv' With CSV DELIMITER ',';</pre></dd>
 
 <dt><strong>Delete a table</strong></dt>
 <dd><pre>postgres=# DROP TABLE [tablename]</pre></dd>
