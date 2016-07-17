@@ -41,6 +41,9 @@ Here is a quick list of commands you'll use all the time.
 <dt><strong>Save table query results to a file</strong></dt>
 <dd><pre>postgres=# COPY (select * from [tablename]) TO ''/path/to/file/[tablename].csv' With CSV DELIMITER ',';</pre></dd>
 
+<dt><strong>Execute query file from CLI</strong></dt>
+<dd><pre>$ psql -h [host] -d [databasename] -U [username] -p [port] -a -q -w -f [filename].sql
+
 <dt><strong>Backup database</strong></dt>
 <dd><pre>$ pg_dump --no-privileges --no-owner --no-reconnect -U [username] [databasename] -Fc &gt; backup.dump</pre></dd>
 
