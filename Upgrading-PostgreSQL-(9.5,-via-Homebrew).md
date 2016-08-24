@@ -27,3 +27,5 @@ Make a new database:
     Start PostgreSQL back up!
 
     $ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.postgresql.plist
+
+This page adapted from [https://kkob.us/2016/01/09/homebrew-and-postgresql-9-5/](https://kkob.us/2016/01/09/homebrew-and-postgresql-9-5/)
